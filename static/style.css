@@ -1,0 +1,91 @@
+:root{
+  --primary: #6366f1;
+  --bg: #f1f5f9;
+}
+
+/* BODY */
+body{
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg,#eef2ff,#f8fafc);
+}
+
+/* CENTER */
+.app-root{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+/* CARD */
+.main-card{
+  border-radius:20px;
+  backdrop-filter: blur(10px);
+  background: rgba(255,255,255,0.8);
+  box-shadow:0 10px 40px rgba(0,0,0,0.08);
+}
+
+/* LOGO */
+.logo{
+  width:70px;
+  opacity:.8;
+}
+
+/* DROP AREA */
+#drop-area{
+  border:2px dashed #c7d2fe;
+  padding:30px;
+  border-radius:14px;
+  background:#f8fafc;
+  transition:0.3s;
+}
+
+#drop-area:hover{
+  background:#eef2ff;
+  border-color:var(--primary);
+}
+
+/* BUTTON */
+.btn-primary{
+  background:var(--primary);
+  border:none;
+  border-radius:10px;
+  padding:12px;
+  font-weight:500;
+}
+
+.btn-primary:hover{
+  transform:translateY(-2px);
+  box-shadow:0 6px 20px rgba(99,102,241,0.3);
+}
+
+/* RESULT */
+.result-box{
+  background:#f8fafc;
+  padding:15px;
+  border-radius:12px;
+}
+
+/* IMAGE */
+.preview-img{
+  max-width:100%;
+  border-radius:10px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.1);
+}
+
+/* PROGRESS */
+.progress{
+  height:8px;
+  border-radius:10px;
+}
+
+.progress-bar{
+  background:linear-gradient(90deg,#6366f1,#22c55e);
+}
+
+/* FOOTER */
+.card-footer{
+  background:none;
+  border:none;
+  color:#64748b;
+}
